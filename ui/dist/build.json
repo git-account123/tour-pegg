@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "page": {
+    "app_name": "Main",
+    "chrome_source": "auto",
+    "fonts": null,
+    "icons_href": "/icons.css",
+    "icons_ver": "d771f1ab",
+    "peg_namespace": "tour-peg",
+    "uses_chrome": true,
+    "uses_icons": true,
+    "uses_rtc": false,
+    "ver": "7d7af5a5"
+  },
+  "sdk": "0.174.0"
+}

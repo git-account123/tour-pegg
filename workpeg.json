@@ -1,0 +1,14 @@
+{
+  "namespace": "tour-peg",
+  "sdk": "0.174.0",
+  "function": {
+    "entrypoint": "app.main:main"
+  },
+  "runtime": {
+    "default": "docker",
+    "docker": {
+      "host": "127.0.0.1",
+      "port": 8000
+    }
+  }
+}
